@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Stress Relief - Mindful Study</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-leaf"></i>
+                <span>MindfulStudy</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#about" class="nav-link">About</a>
+                <button class="btn-login" id="login-btn">Login</button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Relieve Academic Stress,<br>Embrace Mindful Learning</h1>
+                <p class="hero-description">A comprehensive platform designed to help students manage stress, improve focus, and maintain mental well-being throughout their academic journey.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" id="get-started-btn">Get Started</button>
+                    <button class="btn-secondary" id="learn-more-btn">Learn More</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>Mindfulness</h3>
+                </div>
+                <div class="floating-card">
+                    <i class="fas fa-calendar-check"></i>
+                    <h3>Planning</h3>
+                </div>
+                <div class="floating-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>Wellness</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">Stress Relief Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lungs"></i>
+                    </div>
+                    <h3>Breathing Exercises</h3>
+                    <p>Guided breathing techniques to calm your mind and reduce anxiety during stressful study sessions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-meditation"></i>
+                    </div>
+                    <h3>Meditation Sessions</h3>
+                    <p>Short meditation practices designed specifically for students to improve focus and mental clarity.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3>Study Planner</h3>
+                    <p>Smart study planning tools to organize your workload and reduce last-minute stress.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Mood Tracking</h3>
+                    <p>Track your daily mood and stress levels to identify patterns and improve your mental health.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Study Journal</h3>
+                    <p>Reflect on your learning journey and express your thoughts in a private, secure journal.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Stress Tips</h3>
+                    <p>Evidence-based tips and resources to help you manage academic pressure effectively.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Welcome Back</h2>
+                <span class="close" id="close-login">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="auth-tabs">
+                    <button class="tab-btn active" data-tab="login">Login</button>
+                    <button class="tab-btn" data-tab="signup">Sign Up</button>
+                </div>
+                
+                <div id="login-tab" class="tab-content active">
+                    <form class="auth-form" id="login-form">
+                        <div class="form-group">
+                            <label for="login-email">Email</label>
+                            <input type="email" id="login-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">Password</label>
+                            <input type="password" id="login-password" required>
+                        </div>
+                        <button type="submit" class="btn-primary full-width">Login</button>
+                    </form>
+                </div>
+                
+                <div id="signup-tab" class="tab-content">
+                    <form class="auth-form" id="signup-form">
+                        <div class="form-group">
+                            <label for="signup-name">Full Name</label>
+                            <input type="text" id="signup-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-email">Email</label>
+                            <input type="email" id="signup-email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-password">Password</label>
+                            <input type="password" id="signup-password" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-confirm">Confirm Password</label>
+                            <input type="password" id="signup-confirm" required>
+                        </div>
+                        <button type="submit" class="btn-primary full-width">Sign Up</button>
+                    </form>
+                </div>
+                
+                <div class="divider">
+                    <span>or</span>
+                </div>
+                
+                <div class="google-auth">
+                    <div id="g_id_onload"
+                         data-client_id="YOUR_GOOGLE_CLIENT_ID"
+                         data-callback="handleCredentialResponse"
+                         data-auto_prompt="false">
+                    </div>
+                    <div class="g_id_signin"
+                         data-type="standard"
+                         data-size="large"
+                         data-theme="outline"
+                         data-text="sign_in_with"
+                         data-shape="rectangular"
+                         data-logo_alignment="left">
+                    </div>
+                    <p class="google-note">To enable Google Sign-In, replace YOUR_GOOGLE_CLIENT_ID with your actual Google OAuth Client ID</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard (Hidden initially) -->
+    <div id="dashboard" class="dashboard hidden">
+        <div class="dashboard-header">
+            <h1>Welcome to Your Stress Relief Dashboard</h1>
+            <button class="btn-logout" id="logout-btn">Logout</button>
+        </div>
+        
+        <div class="dashboard-content">
+            <div class="dashboard-grid">
+                <!-- Quick Actions -->
+                <div class="dashboard-card">
+                    <h3>Quick Actions</h3>
+                    <div class="quick-actions">
+                        <button class="action-btn" id="breathing-btn">
+                            <i class="fas fa-lungs"></i>
+                            <span>Breathing Exercise</span>
+                        </button>
+                        <button class="action-btn" id="meditation-btn">
+                            <i class="fas fa-meditation"></i>
+                            <span>5-Min Meditation</span>
+                        </button>
+                        <button class="action-btn" id="mood-btn">
+                            <i class="fas fa-smile"></i>
+                            <span>Log Mood</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Study Planner -->
+                <div class="dashboard-card">
+                    <h3>Today's Study Plan</h3>
+                    <div class="study-planner">
+                        <div class="add-task">
+                            <input type="text" id="task-input" placeholder="Add a new task...">
+                            <button id="add-task-btn">Add</button>
+                        </div>
+                        <ul id="task-list" class="task-list"></ul>
+                    </div>
+                </div>
+
+                <!-- Mood Tracker -->
+                <div class="dashboard-card">
+                    <h3>Mood Tracker</h3>
+                    <div class="mood-tracker">
+                        <div class="mood-options">
+                            <button class="mood-btn" data-mood="1">😢</button>
+                            <button class="mood-btn" data-mood="2">😕</button>
+                            <button class="mood-btn" data-mood="3">😐</button>
+                            <button class="mood-btn" data-mood="4">😊</button>
+                            <button class="mood-btn" data-mood="5">😄</button>
+                        </div>
+                        <div class="mood-chart" id="mood-chart">
+                            <canvas id="moodCanvas" width="300" height="150"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Breathing Exercise Modal -->
+                <div id="breathing-modal" class="modal">
+                    <div class="modal-content breathing-modal">
+                        <div class="modal-header">
+                            <h2>Breathing Exercise</h2>
+                            <span class="close" id="close-breathing">&times;</span>
+                        </div>
+                        <div class="breathing-container">
+                            <div class="breathing-circle" id="breathing-circle">
+                                <div class="breathing-text" id="breathing-text">Click Start</div>
+                            </div>
+                            <div class="breathing-controls">
+                                <button id="start-breathing" class="btn-primary">Start</button>
+                                <button id="stop-breathing" class="btn-secondary">Stop</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
